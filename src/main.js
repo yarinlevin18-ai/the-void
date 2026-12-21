@@ -86,10 +86,10 @@ function resolveFX() {
   for (const k of KEYED) { const a = beatFX(i0, k), b = beatFX(i1, k); curFX[k] = a + (b - a) * f; }
 }
 let fxSync = () => {}, fxMaybeSync = () => {};  // assigned by the FX panel wiring below
-// Dev tooling (all panels + Director Mode) is available in `npm run dev`, and on
-// a published build ONLY when the URL carries ?edit. The plain published site is
-// preview-only — visitors get the flythrough with no editor surface.
-const DEV_TOOLS = import.meta.env.DEV || new URLSearchParams(location.search).has('edit');
+// Dev tooling (all panels + Director Mode) exists only in `npm run dev`. The
+// published build is preview-only — no URL flag opens the editor there, so
+// visitors always get the flythrough with no editor surface.
+const DEV_TOOLS = import.meta.env.DEV;
 const UP_NORMAL = [0, 1, 0];
 const UP_VERTICAL = [0, 0, -1]; // "look straight up" orientation
 

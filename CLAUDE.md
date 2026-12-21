@@ -300,8 +300,9 @@ repo connected, **push to main auto-deploys** (verified 2026-08-30; the old
   address, "click to copy", the © row and the finale's second line are in the body font too
   (no Doto caps, no condensed address); only the name and "That's the tour." keep the display face.
 - **Director Mode** (`E`) and the FX/Transitions/UI/Assets panels
-  (`B T U A`) are **dev-only**: gated by `DEV_TOOLS = import.meta.env.DEV ||
-  ?edit` in the URL. Visitors never see them.
+  (`B T U A`) are **dev-only**: gated by `DEV_TOOLS = import.meta.env.DEV`
+  (the old `?edit` URL flag was removed 2026-12-21, so a published build never
+  opens the editor). Visitors never see them.
 
 ## The flight (DEFAULT_BEATS, `src/main.js`)
 0. **Opening** — the name in display type, the role, "Available now" and the "Start the tour" CTA (see **Loader and Opening**).
