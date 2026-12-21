@@ -1,11 +1,15 @@
 # The Void
 
+> Built by **Yarin Levin** · [yarinlevin.site](https://yarinlevin.site)
+
+<!-- Demo GIF: save it as docs/demo.gif, then remove the comment markers on the next line. -->
+<!-- ![Demo](docs/demo.gif) -->
+
 Yarin Levin's portfolio: a 3D flight through a living data network. Each stop
 tells part of the story: the person, the way of building, seven projects, and
 how to get in touch. Built by directing Claude Code end to end.
 
-**Live:** https://yarinlevin.com (until the domain goes live:
-https://the-void-khaki-pi.vercel.app)
+**Live:** https://yarinlevin.site
 
 ## Stack
 
